@@ -64,3 +64,7 @@ bot reads no clock, no environment and no randomness; every decision derives
 from the hello, batch events, marks, fills and account the harness sends.
 Constants are validated at startup so a parameter edit that drifts from the
 intended values fails loudly instead of trading quietly on wrong numbers.
+
+## Validation
+
+grade-local (process driver): net PnL -0.326905533 SOL on dev data, 387 fills over 196 coins, win rate 14.3%, max drawdown 0.0468, guardrails met. Below hold-cash on dev data; submitted as-is.
